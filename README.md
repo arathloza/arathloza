@@ -13,8 +13,9 @@ My academic experience includes working with public LIGO/GWOSC data and Newtonia
 ### Technical Skills
 Python · Matlab · NumPy · Pandas · Matplotlib · h5py · Jupyter · Git
 
-### Beyond Physics
-Founder of **Quetzal Computers**, a STEM initiative focused on refurbishing and donating computers to expand access to technology and education.
+### Leadership & Outreach
+
+Founder of [Quetzal Computers](https://www.quetzalcomputers.mx), a STEM initiative dedicated to refurbishing and donating computers to expand access to technology and education.
 <!--
 **arathloza/arathloza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
