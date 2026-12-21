@@ -11,7 +11,7 @@ My academic experience includes working with public LIGO/GWOSC data and Newtonia
 - Signal processing and computational physics
 
 ### Technical Skills
-Python · NumPy · Pandas · Matplotlib · h5py · Jupyter · Git
+Python · Mathlab · NumPy · Pandas · Matplotlib · h5py · Jupyter · Git
 
 ### Beyond Physics
 Founder of **Quetzal Computers**, a STEM initiative focused on refurbishing and donating computers to expand access to technology and education.
