@@ -3,7 +3,7 @@
 
 I am a Physics undergraduate at the **University of Guadalajara (CUCEI)**, interested in gravitational-wave astrophysics, computational astrophysics, and numerical methods.
 
-My academic experience includes working with public LIGO/GWOSC data and Newtonian and post-Newtonian simulations of accretion disks. I use Python for scientific computing, data analysis, and visualization, with an emphasis on reproducible and well-documented workflows.
+My academic experience includes working with public LIGO/GWOSC data and Newtonian simulations of accretion disks. I use Python for scientific computing, data analysis, and visualization, with an emphasis on reproducible and well-documented workflows.
 
 ### Research Interests
 - Gravitational waves and compact objects
